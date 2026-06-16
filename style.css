@@ -1,0 +1,88 @@
+/* ===== BASIC SETUP ===== */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #e8ffe8;
+}
+
+/* ===== HEADER ===== */
+header {
+  background: #0a7d32;
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+header .logo {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+  text-align: center;
+  padding: 70px 20px;
+  background: white;
+}
+
+.hero h1 {
+  color: #0a7d32;
+}
+
+/* ===== STATS CARDS ===== */
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+.card {
+  background: #0a7d32;
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 180px;
+  text-align: center;
+}
+
+.card h2 {
+  font-size: 40px;
+}
+
+/* ===== SECTIONS ===== */
+section {
+  padding: 40px;
+  text-align: center;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: white;
+  margin: 8px auto;
+  padding: 10px;
+  width: 250px;
+  border-radius: 5px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
